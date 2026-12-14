@@ -1,0 +1,402 @@
+[
+  {
+    "emitido_por": "Laura Mendoza",
+    "enviado_en": "02/11/2026",
+    "recibido_en": "02/12/2026",
+    "asunto": "Informe mensual de ventas",
+    "contenido": "Hola, te adjunto el borrador del informe mensual de ventas para su revisión antes del cierre......",
+    "tamaño": 1100
+  },
+  {
+    "emitido_por": "Carlos Navarro",
+    "enviado_en": "02/11/2026",
+    "recibido_en": "03/11/2026",
+    "asunto": "Cena este viernes en el centro",
+    "contenido": "Hola, ¿qué tal la semana? Nos vamos a reunir el viernes por la noche a cenar, avísame si te apuntas......",
+    "tamaño": 38
+  },
+  {
+    "emitido_por": "Liz A. Fuentes",
+    "enviado_en": "02/11/2026",
+    "recibido_en": "03/11/2026",
+    "asunto": "Versión final informe mensual",
+    "contenido": "Envío la versión definitiva del informe con todas las correcciones incorporadas......",
+    "tamaño": 1296
+  },
+  {
+    "emitido_por": "Fabian Cabrera",
+    "enviado_en": "02/11/2026",
+    "recibido_en": "04/11/2026",
+    "asunto": "Urgente: revisión contrato mantenimiento",
+    "contenido": "El abogado sugiere modificar dos cláusulas antes de la firma definitiva......",
+    "tamaño": 684
+  },
+  {
+    "emitido_por": "Dario Quintana",
+    "enviado_en": "04/11/2026",
+    "recibido_en": "04/11/2026",
+    "asunto": "Fotos de la playa del fin de semana",
+    "contenido": "Te paso algunas fotos del sábado en la playa, que bien la pasamos......",
+    "tamaño": 2239
+  },
+  {
+    "emitido_por": "Liz A. Fuentes",
+    "enviado_en": "04/11/2026",
+    "recibido_en": "04/11/2026",
+    "asunto": "Citación a reunión de presentación resultados",
+    "contenido": "Estás citada a la presentación de resultados trimestrales el próximo jueves......",
+    "tamaño": 34
+  },
+  {
+    "emitido_por": "Samantha Jiménez",
+    "enviado_en": "04/11/2026",
+    "recibido_en": "08/12/2026",
+    "asunto": "Resumen semanal incidencias soporte",
+    "contenido": "Durante esta semana se han cerrado veinticuatro incidencias sin cortes críticos......",
+    "tamaño": 2000
+  },
+  {
+    "emitido_por": "Elias Fabré",
+    "enviado_en": "04/11/2026",
+    "recibido_en": "04/11/2026",
+    "asunto": "Posible reunión para estudiar Python para el examen",
+    "contenido": "Estamos atrasados en el estudio. Si no nos ponemos las pilas va a ser difícil aprobar......",
+    "tamaño": 63
+  },
+  {
+    "emitido_por": "Elio Francesena",
+    "enviado_en": "06/11/2026",
+    "recibido_en": "06/11/2026",
+    "asunto": "Revisión informe mensual de presupuesto",
+    "contenido": "He actualizado las partidas del presupuesto según las observaciones comentadas ayer......",
+    "tamaño": 587
+  },
+  {
+    "emitido_por": "Angie Rosquet",
+    "enviado_en": "06/11/2026",
+    "recibido_en": "06/11/2026",
+    "asunto": "RE: Solicitud vacaciones equipo desarrollo",
+    "contenido": "Te remito el cuadrante con las fechas solicitadas para el próximo mes......",
+    "tamaño": 22
+  },
+  {
+    "emitido_por": "Carlos Navarro",
+    "enviado_en": "06/11/2026",
+    "recibido_en": "06/11/2026",
+    "asunto": "Receta del mojito",
+    "contenido": "Quedas encargado de preparar los mojitos en la fiesta del domingo......",
+    "tamaño": 105
+  },
+  {
+    "emitido_por": "Henry Reyes",
+    "enviado_en": "06/11/2026",
+    "recibido_en": "07/11/2026",
+    "asunto": "Auditoría interna seguridad informática",
+    "contenido": "Adjunto las conclusiones preliminares de la auditoría realizada sobre los servidores......",
+    "tamaño": 1321
+  },
+  {
+    "emitido_por": "Laura Mendoza",
+    "enviado_en": "09/11/2026",
+    "recibido_en": "09/11/2026",
+    "asunto": "Factura pendiente de reunión con el proveedor",
+    "contenido": "Te reenvío la factura pendiente correspondiente al último periodo de facturación......",
+    "tamaño": 1208
+  },
+  {
+    "emitido_por": "Alejandro Cruz",
+    "enviado_en": "09/11/2026",
+    "recibido_en": "03/12/2026",
+    "asunto": "Informe mensual de ventas",
+    "contenido": "Hola, te adjunto el borrador del informe mensual de noviembre para su revisión antes del cierre......",
+    "tamaño": 1005
+  },
+  {
+    "emitido_por": "Angie Rosquet",
+    "enviado_en": "09/11/2026",
+    "recibido_en": "09/11/2026",
+    "asunto": "Felicidades por tu cumpleaños",
+    "contenido": "¡Muchas felicidades! Espero que pases un día genial y que lo celebremos pronto tomando algo......",
+    "tamaño": 44
+  },
+  {
+    "emitido_por": "Laura Mendoza",
+    "enviado_en": "09/11/2026",
+    "recibido_en": "10/11/2026",
+    "asunto": "Urgente: revisión contrato mantenimiento",
+    "contenido": "El departamento legal sugiere modificar dos cláusulas antes de la firma definitiva......",
+    "tamaño": 662
+  },
+  {
+    "emitido_por": "Carlos Navarro",
+    "enviado_en": "10/11/2026",
+    "recibido_en": "10/11/2026",
+    "asunto": "Invitación presentación resultados",
+    "contenido": "Quedas invitado a la presentación de resultados trimestrales el próximo jueves......",
+    "tamaño": 72
+  },
+  {
+    "emitido_por": "Henry Reyes",
+    "enviado_en": "10/11/2026",
+    "recibido_en": "11/11/2026",
+    "asunto": "RE: Cena este viernes en el centro",
+    "contenido": "Cuenta conmigo para el viernes, llego sobre las nueve porque salgo un poco tarde......",
+    "tamaño": 18
+  },
+  {
+    "emitido_por": "Elias Fabré",
+    "enviado_en": "10/11/2026",
+    "recibido_en": "03/12/2026",
+    "asunto": "FW: Resumen semanal incidencias por apagón",
+    "contenido": "Durante esta semana yo también he tenido varios apagones......",
+    "tamaño": 189
+  },
+  {
+    "emitido_por": "Carlos Navarro",
+    "enviado_en": "10/11/2026",
+    "recibido_en": "12/11/2026",
+    "asunto": "Reunión de coordinación proyecto Alfa",
+    "contenido": "Buenos días, confirmamos la reunión de coordinación mañana a las diez en la sala principal......",
+    "tamaño": 200
+  },
+  {
+    "emitido_por": "Alejandro Cruz",
+    "enviado_en": "12/11/2026",
+    "recibido_en": "08/12/2026",
+    "asunto": "Partido de pelota este sábado",
+    "contenido": "¿Te viene bien jugar pelota el sábado por la mañana para echar un partido contra los de matemática......",
+    "tamaño": 22
+  },
+  {
+    "emitido_por": "Alejandro Cruz",
+    "enviado_en": "01/12/2026",
+    "recibido_en": "13/12/2026",
+    "asunto": "RE: Revisión informe mensual de presupuesto para diciembre",
+    "contenido": "He actualizado las partidas del presupuesto según las observaciones comentadas ayer......",
+    "tamaño": 634
+  },
+  {
+    "emitido_por": "Elias Fabré",
+    "enviado_en": "12/11/2026",
+    "recibido_en": "01/12/2026",
+    "asunto": "FW: Auditoría interna seguridad informática",
+    "contenido": "Adjunto las conclusiones preliminares de la auditoría realizada sobre los servidores......",
+    "tamaño": 1065
+  },
+  {
+    "emitido_por": "Rocío Jimenez",
+    "enviado_en": "14/11/2026",
+    "recibido_en": "14/11/2026",
+    "asunto": "Urgente: aclaracion para el examen de Python",
+    "contenido": "Alguno de uds ya descargó las notas que puso el profe para el examen de Python......",
+    "tamaño": 261
+  },
+  {
+    "emitido_por": "Samantha Jiménez",
+    "enviado_en": "14/11/2026",
+    "recibido_en": "14/11/2026",
+    "asunto": "Libro de Python para Ciencia de Datos",
+    "contenido": "Te adjunto el libro que te dije. Creo que está muy bueno para estudiar para el examen......",
+    "tamaño": 68
+  },
+  {
+    "emitido_por": "Fabian Enrique",
+    "enviado_en": "14/11/2026",
+    "recibido_en": "14/11/2026",
+    "asunto": "RE: Informe mensual de ventas",
+    "contenido": "Hola, te adjunto el borrador del informe mensual de ventas para su revisión antes del cierre......",
+    "tamaño": 871
+  },
+  {
+    "emitido_por": "Elio Francesena",
+    "enviado_en": "15/11/2026",
+    "recibido_en": "15/11/2026",
+    "asunto": "Confirmación pago factura pendiente",
+    "contenido": "Te confirmo que la transferencia de la factura pendiente ya ha sido procesada por administración......",
+    "tamaño": 31
+  },
+  {
+    "emitido_por": "Fabian Enrique",
+    "enviado_en": "15/11/2026",
+    "recibido_en": "15/11/2026",
+    "asunto": "RE: Fotos del viaje del fin de semana",
+    "contenido": "¡Qué buenas fotos! Guárdame las del mirador que salieron espectaculares......",
+    "tamaño": 1705
+  },
+  {
+    "emitido_por": "Laura Mendoza",
+    "enviado_en": "15/11/2026",
+    "recibido_en": "15/11/2026",
+    "asunto": "Reunión de coordinación proyecto Alfa",
+    "contenido": "Buenos días, confirmamos la reunión de coordinación mañana a las diez en la sala principal......",
+    "tamaño": 39
+  },
+  {
+    "emitido_por": "Rocío Jimenez",
+    "enviado_en": "17/11/2026",
+    "recibido_en": "17/11/2026",
+    "asunto": "Convocatoria reunión seguimiento informe",
+    "contenido": "Nos vemos el lunes para revisar el avance del informe trimestral con todo el equipo......",
+    "tamaño": 36
+  },
+  {
+    "emitido_por": "Alejandro de la Torre",
+    "enviado_en": "17/11/2026",
+    "recibido_en": "17/11/2026",
+    "asunto": "Plan para festejar el aprobado",
+    "contenido": "Estábamos mirando posibles fechas para celebrar los resultados, dime qué fechas te cuadran......",
+    "tamaño": 124
+  },
+  {
+    "emitido_por": "Carlos Navarro",
+    "enviado_en": "17/11/2026",
+    "recibido_en": "19/11/2026",
+    "asunto": "Informe técnico incidencia servidor",
+    "contenido": "El problema de latencia quedó resuelto tras reiniciar el servicio y revisar los registros......",
+    "tamaño": 94
+  },
+  {
+    "emitido_por": "José A. Cruz",
+    "enviado_en": "18/11/2026",
+    "recibido_en": "18/11/2026",
+    "asunto": "Versión final informe mensual",
+    "contenido": "Envío la versión definitiva del informe con todas las correcciones incorporadas......",
+    "tamaño": 1716
+  },
+  {
+    "emitido_por": "Elio Francesena",
+    "enviado_en": "18/11/2026",
+    "recibido_en": "18/11/2026",
+    "asunto": "RE: Urgente: aprobación presupuesto proyecto Alfa",
+    "contenido": "Necesitamos tu visto bueno hoy mismo para cerrar el presupuesto del proyecto Alfa......",
+    "tamaño": 382
+  },
+  {
+    "emitido_por": "Rocío Jimenez",
+    "enviado_en": "18/11/2026",
+    "recibido_en": "18/11/2026",
+    "asunto": "clase de salsa",
+    "contenido": "Recuerda que el domingo tenemos ensayos, dime si por fin vas a ir......",
+    "tamaño": 32
+  },
+  {
+    "emitido_por": "Fabian Cabrera",
+    "enviado_en": "20/11/2026",
+    "recibido_en": "20/11/2026",
+    "asunto": "Propuesta comercial cliente Norte",
+    "contenido": "Comparto la propuesta comercial actualizada con los descuentos aprobados por dirección......",
+    "tamaño": 1429
+  },
+  {
+    "emitido_por": "Laura Mendoza",
+    "enviado_en": "20/11/2026",
+    "recibido_en": "20/11/2026",
+    "asunto": "Confirmación pago factura pendiente",
+    "contenido": "Te confirmo que la transferencia de la factura pendiente ya ha sido procesada por administración......",
+    "tamaño": 73
+  },
+  {
+    "emitido_por": "Alejandro de la Torre",
+    "enviado_en": "20/11/2026",
+    "recibido_en": "20/11/2026",
+    "asunto": "FW: Entradas para el teatro el martes",
+    "contenido": "Te reenvío el correo con los códigos QR de las entradas por si llegas antes que nosotros......",
+    "tamaño": 536
+  },
+  {
+    "emitido_por": "Alejandro de la Torre",
+    "enviado_en": "22/11/2026",
+    "recibido_en": "22/11/2026",
+    "asunto": "Actualización calendario proyecto Beta",
+    "contenido": "Hemos ajustado las fechas de entrega de la segunda fase del proyecto Beta......",
+    "tamaño": 49
+  },
+  {
+    "emitido_por": "Henry Reyes",
+    "enviado_en": "22/11/2026",
+    "recibido_en": "23/11/2026",
+    "asunto": "Convocatoria reunión seguimiento informe",
+    "contenido": "Nos vemos el lunes para revisar el avance del informe trimestral con todo el equipo......",
+    "tamaño": 36
+  },
+  {
+    "emitido_por": "Dario Quintana",
+    "enviado_en": "22/11/2026",
+    "recibido_en": "22/11/2026",
+    "asunto": "Informe técnico incidencia servidor",
+    "contenido": "El problema de latencia quedó resuelto tras reiniciar el servicio y revisar los registros......",
+    "tamaño": 133
+  },
+  {
+    "emitido_por": "Liz A. Fuentes",
+    "enviado_en": "24/11/2026",
+    "recibido_en": "24/11/2026",
+    "asunto": "Gimnasia",
+    "contenido": "Hoy se me complica llegar a tiempo, ¿podemos pasar la clase de gimnasia para mañana a la misma hora?......",
+    "tamaño": 29
+  },
+  {
+    "emitido_por": "Samantha Jiménez",
+    "enviado_en": "24/11/2026",
+    "recibido_en": "24/11/2026",
+    "asunto": "FW: Urgente: aprobación presupuesto proyecto Alfa",
+    "contenido": "Necesitamos tu visto bueno hoy mismo para cerrar el presupuesto del proyecto Alfa......",
+    "tamaño": 389
+  },
+  {
+    "emitido_por": "Laura Mendoza",
+    "enviado_en": "24/11/2026",
+    "recibido_en": "25/11/2026",
+    "asunto": "Consulta sobre factura rectificativa",
+    "contenido": "Por favor, revisa los datos fiscales de esta factura antes de enviarla al cliente......",
+    "tamaño": 230
+  },
+  {
+    "emitido_por": "José A. Cruz",
+    "enviado_en": "25/11/2026",
+    "recibido_en": "25/11/2026",
+    "asunto": "Café pendiente esta semana",
+    "contenido": "Hace mucho que no nos vemos con calma, dime qué tarde tienes libre para tomarnos un café......",
+    "tamaño": 12
+  },
+  {
+    "emitido_por": "José A. Cruz",
+    "enviado_en": "25/11/2026",
+    "recibido_en": "25/11/2026",
+    "asunto": "RE: Propuesta comercial de la miPyme",
+    "contenido": "Comparto la propuesta comercial actualizada con los descuentos aprobados por dirección......",
+    "tamaño": 1287
+  },
+  {
+    "emitido_por": "Angie Rosquet",
+    "enviado_en": "25/11/2026",
+    "recibido_en": "27/11/2026",
+    "asunto": "Confirmación pago factura pendiente",
+    "contenido": "Te confirmo que la transferencia de la factura pendiente ya ha sido procesada por administración......",
+    "tamaño": 29
+  },
+  {
+    "emitido_por": "Fabian Cabrera",
+    "enviado_en": "26/11/2026",
+    "recibido_en": "26/11/2026",
+    "asunto": "Solicitud vacaciones equipo desarrollo",
+    "contenido": "Te remito el cuadrante con las fechas solicitadas para el próximo mes......",
+    "tamaño": 31
+  },
+  {
+    "emitido_por": "Dario Quintana",
+    "enviado_en": "26/11/2026",
+    "recibido_en": "26/11/2026",
+    "asunto": "RE: Plan para el fin de semana",
+    "contenido": "Me parece buena esta opción del campismo, por mí cualquier fin de semana me viene bien......",
+    "tamaño": 57
+  },
+  {
+    "emitido_por": "Fabian Enrique",
+    "enviado_en": "26/11/2026",
+    "recibido_en": "28/11/2026",
+    "asunto": "Actualización calendario de examenes",
+    "contenido": "En la pasada reunión a la que no pudiste asistir hubo cambios en el calendario de examenes aqí te lo adjunto......",
+    "tamaño": 104
+  }
+]
